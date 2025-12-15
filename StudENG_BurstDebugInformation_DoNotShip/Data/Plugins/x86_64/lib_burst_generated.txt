@@ -10,7 +10,6 @@ Library: D:\Unity Project D\My project\Temp\BurstOutput\Data\Plugins\x86_64\lib_
 --linker-options=PdbAltPath="StudENG_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\Unity Project D\My project\Temp\Burst
---debug=Full
 --key-folder=D:/Program Files/Unity/6000.1.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
 --decode-folder=D:\Unity Project D\My project\Library\Burst
 --output=D:\Unity Project D\My project\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst_generated
@@ -37,7 +36,6 @@ Library: D:\Unity Project D\My project\Temp\BurstOutput\Data\Plugins\x86_64\lib_
 --linker-options=PdbAltPath="StudENG_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\Unity Project D\My project\Temp\Burst
---debug=Full
 --key-folder=D:/Program Files/Unity/6000.1.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
 --decode-folder=D:\Unity Project D\My project\Library\Burst
 --output=D:\Unity Project D\My project\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst_generated
@@ -64,7 +62,6 @@ Library: D:\Unity Project D\My project\Temp\BurstOutput\Data\Plugins\x86_64\lib_
 --linker-options=PdbAltPath="StudENG_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\Unity Project D\My project\Temp\Burst
---debug=Full
 --key-folder=D:/Program Files/Unity/6000.1.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
 --decode-folder=D:\Unity Project D\My project\Library\Burst
 --output=D:\Unity Project D\My project\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst_generated
@@ -181,7 +178,6 @@ Library: D:\Unity Project D\My project\Temp\BurstOutput\Data\Plugins\x86_64\lib_
 --linker-options=PdbAltPath="StudENG_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\Unity Project D\My project\Temp\Burst
---debug=Full
 --key-folder=D:/Program Files/Unity/6000.1.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
 --decode-folder=D:\Unity Project D\My project\Library\Burst
 --output=D:\Unity Project D\My project\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst_generated
@@ -300,7 +296,6 @@ Library: D:\Unity Project D\My project\Temp\BurstOutput\Data\Plugins\x86_64\lib_
 --linker-options=PdbAltPath="StudENG_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\Unity Project D\My project\Temp\Burst
---debug=Full
 --key-folder=D:/Program Files/Unity/6000.1.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
 --decode-folder=D:\Unity Project D\My project\Library\Burst
 --output=D:\Unity Project D\My project\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst_generated
@@ -321,7 +316,6 @@ Library: D:\Unity Project D\My project\Temp\BurstOutput\Data\Plugins\x86_64\lib_
 --linker-options=PdbAltPath="StudENG_Data/Plugins/x86_64/lib_burst_generated.pdb"
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=D:\Unity Project D\My project\Temp\Burst
---debug=Full
 --key-folder=D:/Program Files/Unity/6000.1.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport
 --decode-folder=D:\Unity Project D\My project\Library\Burst
 --output=D:\Unity Project D\My project\Temp\BurstOutput\Data\Plugins\x86_64\lib_burst_generated
